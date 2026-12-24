@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>皮克球</title>
+<meta name="theme-color" content="#123a5a">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="皮克球">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/icon-180.png">
+<style>
+html,body{height:100%;margin:0}
+body{display:grid;place-content:center;justify-items:center;gap:14px;background:#123a5a;color:#fff;font:600 18px/1.6 system-ui,"PingFang TC","Microsoft JhengHei",sans-serif;text-align:center;padding:24px}
+img{width:96px;height:96px;border-radius:22px}
+p{margin:0;opacity:.8;font-weight:400;font-size:15px}
+</style>
+</head>
+<body>
+<img src="icons/icon-192.png" alt="">
+<div>皮克球</div>
+<p>遊戲檢查中，好了會自動出現在這裡</p>
+<script>
+const look = async () => {
+  try {
+    const r = await fetch('version.json?t=' + Date.now(), { cache: 'no-store' });
+    if (!r.ok) return;
+    await fetch(location.pathname, { cache: 'reload' });
+    location.replace(location.pathname + '?v=' + encodeURIComponent((await r.json()).version));
+  } catch {}
+};
+look();
+setInterval(look, 30000);
+document.addEventListener('visibilitychange', () => document.hidden || look());
+</script>
+</body>
+</html>
