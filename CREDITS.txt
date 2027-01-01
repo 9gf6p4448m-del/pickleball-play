@@ -22,5 +22,5 @@ Island Tree 02（樹木） https://polyhaven.com/a/island_tree_02
 落地 pbimal https://freesound.org/people/pbimal/sounds/826228/
 鼓掌 BigSoundBank https://bigsoundbank.com/applause-from-40-people-1-s3517.html
 歡呼 Nox_Sound https://freesound.org/people/Nox_Sound/sounds/752709/
-公園 Oldome https://freesound.org/people/Oldome/sounds/856310/
+風吹樹葉 BigSoundBank https://bigsoundbank.com/wind-in-a-tree_s0659.html
 裁判與球員的人聲由 Qwen3-TTS 產生，不是真人錄音 / Voices are synthetic (Qwen3-TTS), not recordings of real people
