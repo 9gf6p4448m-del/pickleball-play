@@ -7,8 +7,31 @@
   License: CC BY 4.0  https://creativecommons.org/licenses/by/4.0/
   Changes: 擷取部分片段、換算成骨架參數、降低取樣率並裁剪。 / Selected clips, converted to skeleton parameters, resampled and trimmed.
 
-角色 / Characters
-  VRoid Studio CC0 models  https://opengameart.org/content/vroid-studio-cc0-models  License: CC0
+角色與觀眾 / Characters and spectators
+  Microsoft Rocketbox  https://github.com/microsoft/Microsoft-Rocketbox
+  Changes: 換頭、改體型、重畫球衣、減面，頭髮與帽子另外製作；觀眾算成去背照片。 / Heads swapped, bodies reshaped, kits repainted, meshes reduced; hair and headwear made separately; spectators pre-rendered to images.
+
+  MIT License
+
+  Copyright (c) 2020 Microsoft
+
+  Permission is hereby granted, free of charge, to any person obtaining a copy
+  of this software and associated documentation files (the "Software"), to deal
+  in the Software without restriction, including without limitation the rights
+  to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+  copies of the Software, and to permit persons to whom the Software is
+  furnished to do so, subject to the following conditions:
+
+  The above copyright notice and this permission notice shall be included in all
+  copies or substantial portions of the Software.
+
+  THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+  IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+  FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+  AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+  LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+  OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+  SOFTWARE.
 
 球場與公園照片素材（Poly Haven，CC0 https://creativecommons.org/publicdomain/zero/1.0/）
 Clean Asphalt（球場顆粒） https://polyhaven.com/a/clean_asphalt
